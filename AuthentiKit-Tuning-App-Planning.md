@@ -18,7 +18,7 @@
 - [x] Installer
 - [x] Uninstaller
 - [x] Help/About pages and link to error reporter
-- [ ] ***Add groups to save file XML structure***
+- [ ] **Add groups to save file XML structure**
 - [ ] **Preserve settings on upgrade**
 - [ ] **Update docs**
 - [ ] **Save settings without needing admin permissions**
