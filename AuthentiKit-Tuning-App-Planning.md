@@ -1,5 +1,5 @@
-# Project Planning for AuthentiKit Tuning App
-### Tasks for Minimum Viable Product (MVP)
+# Pre-MVP
+### Tasks
 - [x] Basic GUI
 - [x] DirectX API integration for reading hardware inputs
 - [x] vJoy API integration for outputting to virtual devices
