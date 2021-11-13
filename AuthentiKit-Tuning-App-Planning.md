@@ -22,7 +22,7 @@
 - [ ] **Update docs**
 - [ ] **Save settings without needing admin permissions**
 
-## Ideas/Wishlist for Post MVP
+## Ideas/Wishlist
 * Display vJoy output in GUI for easy calibration
 * Option to start and stop all mappings
 * Traffic light indicators for started/stopped/errored statuses for mappings
