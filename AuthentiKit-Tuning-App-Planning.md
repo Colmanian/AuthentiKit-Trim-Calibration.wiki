@@ -18,14 +18,20 @@
 - [x] Installer
 - [x] Uninstaller
 - [x] Help/About pages and link to error reporter
+- [ ] ***Add groups to save file XML structure***
 - [ ] **Preserve settings on upgrade**
 - [ ] **Update docs**
 - [ ] **Save settings without needing admin permissions**
+- [ ] **Consistent naming between vJoy, the app and MSFS**
 
 ## 💡 Ideas/Wishlist
+* Axis -> Axis Mappings for calibration and reversal
+* Fully integrate virtual output, removing user dependance on vJoy
+* Fully integrate virtual output, removing user dependance on vJoyu
 * Display vJoy output in GUI for easy calibration
 * Option to start and stop all mappings
 * Traffic light indicators for started/stopped/errored statuses for mappings
 * Drop down list for different user configs
 * Import/export user configs
+* Group mappings (e.g. Quadrant, Control Column etc.)
 
