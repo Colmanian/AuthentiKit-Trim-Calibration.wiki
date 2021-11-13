@@ -18,6 +18,7 @@
 - [ ] **Icon**
 - [x] Installer
 - [x] Uninstaller
+- [x] Help/About pages and link to error reporter
 - [ ] **Preserve settings on upgrade**
 - [ ] **Update docs**
 - [ ] **Save settings without needing admin permissions**
