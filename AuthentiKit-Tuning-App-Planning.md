@@ -23,11 +23,11 @@
 - [ ] **Update docs**
 - [ ] **Save settings without needing admin permissions**
 - [ ] **Consistent naming between vJoy, the app and MSFS**
+- [ ] **Update Spitfire MK.IX preset to use only the button mappings (not raw encoder mappings)**
 
 ## 💡 Ideas/Wishlist
 * Axis -> Axis Mappings for calibration and reversal
-* Fully integrate virtual output, removing user dependance on vJoy
-* Fully integrate virtual output, removing user dependance on vJoyu
+* Fully integrate virtual output, removing user dependance on vJoy with custom named vitual devices axes and buttons
 * Display vJoy output in GUI for easy calibration
 * Option to start and stop all mappings
 * Traffic light indicators for started/stopped/errored statuses for mappings
