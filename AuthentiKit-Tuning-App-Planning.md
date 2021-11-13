@@ -1,5 +1,4 @@
-# Pre-MVP
-### Tasks
+# Pre-release To Do List
 - [x] Basic GUI
 - [x] DirectX API integration for reading hardware inputs
 - [x] vJoy API integration for outputting to virtual devices
@@ -22,4 +21,11 @@
 - [ ] **Preserve settings on upgrade**
 - [ ] **Update docs**
 - [ ] **Save settings without needing admin permissions**
+
+# Ideas/Wishlist for Post MVP
+* Display vJoy output in GUI for easy calibration
+* Option to start and stop all mappings
+* Traffic light indicators for started/stopped/errored statuses for mappings
+* Drop down list for different user configs
+* Import/export user configs
 
