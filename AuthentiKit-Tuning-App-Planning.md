@@ -1,4 +1,4 @@
-## Pre-release To Do List
+## 👨‍💻 Pre-release To Do List
 - [x] Basic GUI
 - [x] DirectX API integration for reading hardware inputs
 - [x] vJoy API integration for outputting to virtual devices
@@ -22,7 +22,7 @@
 - [ ] **Update docs**
 - [ ] **Save settings without needing admin permissions**
 
-## Ideas/Wishlist
+## 💡 Ideas/Wishlist
 * Display vJoy output in GUI for easy calibration
 * Option to start and stop all mappings
 * Traffic light indicators for started/stopped/errored statuses for mappings
