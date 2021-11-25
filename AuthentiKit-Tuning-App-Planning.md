@@ -25,7 +25,7 @@
 - [ ] Output channels match the mapping type (e.g. can only choose vJoy Axis in axis mappings, not buttons) ⏳
 - [ ] Auto start with windows option ⏳
 - [ ] Option to start and stop all mappings ⏳
-- [ ] **Button Mapping Threshold Control**
+- [ ] Button Mapping Threshold Control ⏳
 - [ ] **Axis mapping sensitivity slider**
 - [ ] **Raw encoder button mapping**
 - [ ] **Help links for mappings**
