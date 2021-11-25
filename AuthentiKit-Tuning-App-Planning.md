@@ -30,7 +30,6 @@
 - [ ] **Raw encoder button mapping**
 - [ ] **Help links for mappings**
 - [ ] **Tutorial page**
-- [ ] **Consistent branding**
 
 ## 💡 Ideas/Wishlist
 * Axis -> Axis Mappings for calibration and reversal
