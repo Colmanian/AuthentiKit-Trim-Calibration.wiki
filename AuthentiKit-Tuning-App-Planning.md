@@ -27,7 +27,6 @@
 - [ ] Option to start and stop all mappings ⏳
 - [ ] Button Mapping Threshold Control ⏳
 - [ ] Axis mapping sensitivity slider ⏳
-- [ ] **Raw encoder button mapping**
 - [ ] **Help links for mappings**
 - [ ] **Tutorial page**
 
@@ -37,4 +36,4 @@
 * Display vJoy output in GUI for easy calibration
 * Traffic light indicators for started/stopped/errored statuses for mappings
 * Group mappings (e.g. Quadrant, Control Column etc.)
-
+* Raw encoder button mapping
