@@ -14,7 +14,7 @@
 - [x] Preset for MSFS FlyingIron Spitfire Mk. IX, detecting AuthentiKit / Leo Bodnar board if connected
 - [x] Builds to desktop application
 - [x] Set up virtual test environment
-- [ ] **Icon**
+- [ ] Icon ⏳
 - [x] Installer
 - [x] Uninstaller
 - [x] Help/About pages and link to error reporter
