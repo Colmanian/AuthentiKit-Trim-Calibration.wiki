@@ -19,10 +19,10 @@
 - [x] Uninstaller
 - [x] Help/About pages and link to error reporter
 - [ ] Add groups to save file XML structure ⏳
-- [ ] **Preserve settings on upgrade**
+- [ ] Preserve settings on upgrade ⏳
 - [ ] **Help links for mappings**
 - [ ] **Tutorial page**
-- [ ] **Save settings without needing admin permissions**
+- [ ] Save settings without needing admin permissions ⏳
 - [ ] Consistent naming between vJoy, the app and MSFS ⏳
 - [ ] Update Spitfire MK.IX preset to use only the button mappings (not raw encoder mappings) ⏳
 - [ ] Output channels match the mapping type (e.g. can only choose vJoy Axis in axis mappings, not buttons) ⏳
