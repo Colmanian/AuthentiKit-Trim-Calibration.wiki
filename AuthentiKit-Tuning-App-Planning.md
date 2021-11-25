@@ -26,7 +26,7 @@
 - [ ] Auto start with windows option ⏳
 - [ ] Option to start and stop all mappings ⏳
 - [ ] Button Mapping Threshold Control ⏳
-- [ ] Axis mapping sensitivity slider
+- [ ] Axis mapping sensitivity slider ⏳
 - [ ] **Raw encoder button mapping**
 - [ ] **Help links for mappings**
 - [ ] **Tutorial page**
