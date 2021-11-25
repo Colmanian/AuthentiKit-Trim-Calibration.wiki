@@ -25,7 +25,7 @@
 - [ ] Consistent naming between vJoy, the app and MSFS ⏳
 - [ ] Update Spitfire MK.IX preset to use only the button mappings (not raw encoder mappings) ⏳
 - [ ] Output channels match the mapping type (e.g. can only choose vJoy Axis in axis mappings, not buttons) ⏳
-- [ ] ** Option to start and stop all mappings**
+- [ ] **Option to start and stop all mappings**
 
 ## 💡 Ideas/Wishlist
 * Axis -> Axis Mappings for calibration and reversal
