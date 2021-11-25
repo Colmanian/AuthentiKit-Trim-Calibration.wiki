@@ -23,10 +23,11 @@
 - [ ] Consistent naming between vJoy, the app and MSFS ⏳
 - [ ] Update Spitfire MK.IX preset to use only the button mappings (not raw encoder mappings) ⏳
 - [ ] Output channels match the mapping type (e.g. can only choose vJoy Axis in axis mappings, not buttons) ⏳
+- [ ] **Auto start with windows**
+- [ ] **Option to start and stop all mappings**
 - [ ] **Raw encoder button mapping**
 - [ ] **Help links for mappings**
 - [ ] **Tutorial page**
-- [ ] **Option to start and stop all mappings**
 - [ ] **Consistent branding**
 
 ## 💡 Ideas/Wishlist
@@ -37,5 +38,4 @@
 * Drop down list for different user configs
 * Import/export user configs
 * Group mappings (e.g. Quadrant, Control Column etc.)
-* Auto start with windows
 
