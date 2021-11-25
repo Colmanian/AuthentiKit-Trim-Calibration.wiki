@@ -36,6 +36,5 @@
 * Fully integrate virtual output, removing user dependance on vJoy with custom named vitual devices axes and buttons
 * Display vJoy output in GUI for easy calibration
 * Traffic light indicators for started/stopped/errored statuses for mappings
-* Import/export user configs
 * Group mappings (e.g. Quadrant, Control Column etc.)
 
