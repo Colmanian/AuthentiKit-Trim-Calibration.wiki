@@ -22,8 +22,8 @@
 - [ ] **Preserve settings on upgrade**
 - [ ] **Update docs**
 - [ ] **Save settings without needing admin permissions**
-- [ ] **Consistent naming between vJoy, the app and MSFS**
-- [ ] **Update Spitfire MK.IX preset to use only the button mappings (not raw encoder mappings)**
+- [ ] Consistent naming between vJoy, the app and MSFS ⏳
+- [ ] Update Spitfire MK.IX preset to use only the button mappings (not raw encoder mappings) ⏳
 - [ ] Output channels match the mapping type (e.g. can only choose vJoy Axis in axis mappings, not buttons) ⏳
 
 ## 💡 Ideas/Wishlist
