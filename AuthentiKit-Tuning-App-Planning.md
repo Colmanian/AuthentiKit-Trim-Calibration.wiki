@@ -27,8 +27,9 @@
 - [ ] Option to start and stop all mappings ⏳
 - [ ] Button Mapping Threshold Control ⏳
 - [ ] Axis mapping sensitivity slider ⏳
-- [ ] **Help links for mappings**
-- [ ] **Tutorial page**
+- [ ] Defaults to user directory ⏳
+- [ ] Help links for mappings ⏳
+- [ ] **FAQs page**
 
 ## 💡 Ideas/Wishlist
 * Axis -> Axis Mappings for calibration and reversal
