@@ -16,20 +16,20 @@
 - [x] Installer
 - [x] Uninstaller
 - [x] Help/About pages and link to error reporter
-- [ ] Icon ⏳
-- [ ] Add groups to save file XML structure ⏳
-- [ ] Preserve settings on upgrade ⏳
-- [ ] Save settings without needing admin permissions ⏳
-- [ ] Consistent naming between vJoy, the app and MSFS ⏳
-- [ ] Update Spitfire MK.IX preset to use only the button mappings (not raw encoder mappings) ⏳
-- [ ] Output channels match the mapping type (e.g. can only choose vJoy Axis in axis mappings, not buttons) ⏳
-- [ ] Auto start with windows option ⏳
-- [ ] Option to start and stop all mappings ⏳
-- [ ] Button Mapping Threshold Control ⏳
-- [ ] Axis mapping sensitivity slider ⏳
-- [ ] Defaults to user directory ⏳
-- [ ] Help links for mappings ⏳
-- [ ] **FAQs page**
+- [x] Icon
+- [x] Add groups to save file XML structure
+- [x] Preserve settings on upgrade
+- [x] Save settings without needing admin permissions
+- [x] Consistent naming between vJoy, the app and MSFS
+- [x] Update Spitfire MK.IX preset to use only the button mappings (not raw encoder mappings)
+- [x] Output channels match the mapping type (e.g. can only choose vJoy Axis in axis mappings, not buttons)
+- [x] Auto start with windows option
+- [x] Option to start and stop all mappings
+- [x] Button Mapping Threshold Control
+- [x] Axis mapping sensitivity slider
+- [x] Defaults to user directory
+- [x] Help links for mappings
+- [x] FAQs page
 
 ## 💡 Ideas/Wishlist
 * Axis -> Axis Mappings for calibration and reversal
