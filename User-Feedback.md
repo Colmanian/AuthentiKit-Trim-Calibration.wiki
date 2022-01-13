@@ -1,6 +1,6 @@
 ## 🔴 Unresolved Feedback
 * Video tutorial would be useful (skypilotYTS)
-* .net x86 install is tripping people us as people use x64 by default (Sundowner)
+* .net x86 install is tripping people up as people quite reasonably use x64 by default (Sundowner)
 * 150% DPI messes up formatting (Jon Stockwood)
 
 ## 🟡 Dev Done - will be in next release
