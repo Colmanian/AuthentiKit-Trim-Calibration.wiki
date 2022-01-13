@@ -6,5 +6,5 @@
 ## 🟡 Dev Done - will be in next release
 * Need a way of selecting input by pressing a button, rather than using the massive drop down (Sundowner)
 
-## 🟢 Done - in latest release
+## 🟢 Done
 * 
