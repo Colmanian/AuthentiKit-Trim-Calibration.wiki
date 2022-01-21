@@ -9,6 +9,6 @@
 * Video tutorial would be useful (skypilotYTS) 
     * **Note** SimHanger have done an excellent [review and tutorial](https://www.youtube.com/watch?v=Sx6KJ0dEtus) which should help for now 
 * .net x86 install is tripping people up as people quite reasonably use x64 by default (Sundowner)
-* 150% DPI messes up formatting (Jon Stockwood)
+* 150% DPI messes up formatting on Windows 11 (Jon Stockwood)
 * Would like a way of maping axis to axis and saving calibration settings (authentikit-aka-spit40)
 * Would like command line input options, including start-all and config file to load up (Tapi)
