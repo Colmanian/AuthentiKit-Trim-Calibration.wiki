@@ -6,7 +6,8 @@
 * Would like a 'click-extender' function to avoid missed button presses (authentikit-aka-spit40)
 
 ## 🔴 Unresolved Feedback
-* Video tutorial would be useful (skypilotYTS)  *Note* SimHanger have done an excellent [review and tutorial](https://www.youtube.com/watch?v=Sx6KJ0dEtus) which should help for now 
+* Video tutorial would be useful (skypilotYTS) 
+    * **Note** SimHanger have done an excellent [review and tutorial](https://www.youtube.com/watch?v=Sx6KJ0dEtus) which should help for now 
 * .net x86 install is tripping people up as people quite reasonably use x64 by default (Sundowner)
 * 150% DPI messes up formatting (Jon Stockwood)
 * Would like a way of maping axis to axis and saving calibration settings (authentikit-aka-spit40)
