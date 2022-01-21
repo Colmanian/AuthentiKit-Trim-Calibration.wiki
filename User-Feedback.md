@@ -4,7 +4,7 @@
 ## 🟡 Dev Done - will be in next release
 * Need a way of selecting input by pressing a button, rather than using the massive drop down (Sundowner)
 * Would like a 'click-extender' function to avoid missed button presses (authentikit-aka-spit40)
-* [Bug 3](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/3): Can't modify a nameless mapping
+* [Bug 3](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/3): Can't modify a nameless mapping (SimHanger Flight Simulation)
 
 ## 🔴 Unresolved Feedback
 * Video tutorial would be useful (skypilotYTS) 
