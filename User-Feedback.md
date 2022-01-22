@@ -13,3 +13,5 @@
 * 150% DPI messes up formatting on Windows 11 (Jon Stockwood)
 * Would like a way of maping axis to axis and saving calibration settings (authentikit-aka-spit40)
 * Would like command line input options, including start-all and config file to load up (Tapi)
+* [Bug 4](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/4): Axis reverses if the sensitivity goes above 860 (SimHanger Flight Simulation)
+* Would be nice to have a smoother transition between axis steps (mrmisterno1)
