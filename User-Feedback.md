@@ -18,3 +18,4 @@
 * Minimize to Windows tray option (Luke)
 * Load minimized on startup option (Luke)
 * Autostart a given profile on running app (Luke)
+* Refresh input devices button in case you start the app before the desired device is plugged in (authentikit-aka-spit40)
