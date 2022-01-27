@@ -7,6 +7,7 @@
 * [Bug 3](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/3): Can't modify a nameless mapping (SimHanger Flight Simulation)
 * Windows tray icon (Luke)
 * 150% DPI messes up formatting on Windows 11 (Jon Stockwood)
+* Include SimHanger's default settings for Honeycomb trim as a preset (authentikit-aka-spit40)
 
 ## 🔴 Unresolved Feedback
 * Video tutorial would be useful (skypilotYTS) 
