@@ -1,13 +1,13 @@
 ## 🟢 Done
-* 
-
-## 🟡 Dev Done - will be in next release
 * Need a way of selecting input by pressing a button, rather than using the massive drop down (Sundowner)
 * Would like a 'click-extender' function to avoid missed button presses (authentikit-aka-spit40)
 * [Issue 3](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/3): Can't modify a nameless mapping (SimHanger Flight Simulation)
 * [Issue 7](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/7): Program layout broken when scaling 125% or higher on Windows 10 (tgelser)
 * Windows tray icon (Luke)
 * Include SimHanger's default settings for Honeycomb trim as a preset (authentikit-aka-spit40)
+
+## 🟡 Dev Done - will be in next release
+*
 
 ## 🔴 Unresolved Feedback
 * Video tutorial would be useful (skypilotYTS) 
