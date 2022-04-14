@@ -47,3 +47,5 @@
 
 * Get a Windows 11 VM set up to get to the bottom of the DPI scalling issue
 
+* If you get Cam's installer working, be sure to remove all references to InstallForge
+
