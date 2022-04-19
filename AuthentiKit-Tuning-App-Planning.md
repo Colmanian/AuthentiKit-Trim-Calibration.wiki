@@ -42,4 +42,4 @@
 ## 🛠 Version 1.2 Working Notes
 
 * Get a Windows 11 VM set up to get to the bottom of the DPI scalling issue
-
+* Get license in the installer
