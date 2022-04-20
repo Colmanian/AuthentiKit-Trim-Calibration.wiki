@@ -1,4 +1,4 @@
-## 🟢 Done
+## 🟢 Done (1.1)
 * Need a way of selecting input by pressing a button, rather than using the massive drop down (Sundowner)
 * Would like a 'click-extender' function to avoid missed button presses (authentikit-aka-spit40)
 * [Issue 3](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/3): Can't modify a nameless mapping (SimHanger Flight Simulation)
@@ -6,7 +6,7 @@
 * Windows tray icon (Luke)
 * Include SimHanger's default settings for Honeycomb trim as a preset (authentikit-aka-spit40)
 
-## 🟡 Dev Done - will be in next release
+## 🟡 Dev Done - will be in next release (1.2)
 * [Issue 5](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/5): 150% DPI messes up formatting on Windows 11 (Jon Stockwood / cberchtold)
 * .net x86 install is tripping people up as people quite reasonably use x64 by default (Sundowner)
 
