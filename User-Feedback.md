@@ -24,4 +24,4 @@
 * Reorder Mappings (Ian)
 * Bug - Text curser always moves to end on Mapping Name (Ian)
 * Output a text file with your mappings for printing and easy assignment in sim (Ian)
-* Bug - Can't seem to map AuthentiKit Slider Axis
+* Bug - Can't seem to map AuthentiKit Slider Axis (Ian)
