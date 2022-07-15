@@ -27,3 +27,4 @@
 * Bug - Can't seem to map AuthentiKit Slider Axis (Ian)
 * Bug - vJoy Axes have dissapeared after running a game (Ian)
 * Bug - Start on Windows Start indicator not working in menu
+* Behaviour - When you clear all, also clear the save file so you don't overwrite the last one
