@@ -11,6 +11,7 @@
 * .net x86 install is tripping people up as people quite reasonably use x64 by default (Sundowner)
 * Would like a way of maping axis to axis and saving calibration settings (authentikit-aka-spit40)
 * Autostart all on running app (bkielczewski)
+* Behaviour - When you clear all, also clear the save file so you don't overwrite the last one
 
 ## 🔴 Unresolved Feedback
 * Video tutorial would be useful (skypilotYTS) 
@@ -27,4 +28,3 @@
 * Bug - Can't seem to map AuthentiKit Slider Axis (Ian)
 * Bug - vJoy Axes have dissapeared after running a game (Ian)
 * Bug - Start on Windows Start indicator not working in menu
-* Behaviour - When you clear all, also clear the save file so you don't overwrite the last one
