@@ -41,6 +41,6 @@
 
 ## 🛠 Version 1.2 Working Notes
 
-* Get a Windows 11 VM set up to get to the bottom of the DPI scalling issue
 * Get license in the installer
-* Self contained installer that doesn't need separate install of .Net runtime
+* Bug - Start on Windows Start indicator not working in menu
+* Add in 
