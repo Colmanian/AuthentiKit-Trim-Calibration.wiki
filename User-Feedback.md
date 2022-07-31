@@ -12,6 +12,7 @@
 * Would like a way of maping axis to axis and saving calibration settings (authentikit-aka-spit40)
 * Autostart all on running app (bkielczewski)
 * Behaviour - When you clear all, also clear the save file so you don't overwrite the last one
+* Bug - Can't seem to map AuthentiKit Slider Axis (Ian)
 
 ## 🔴 Unresolved Feedback
 * Video tutorial would be useful (skypilotYTS) 
@@ -25,4 +26,4 @@
 * Reorder Mappings (Ian)
 * Bug - Text curser always moves to end on Mapping Name (Ian)
 * Output a text file with your mappings for printing and easy assignment in sim (Ian)
-* Bug - Can't seem to map AuthentiKit Slider Axis (Ian)
+
