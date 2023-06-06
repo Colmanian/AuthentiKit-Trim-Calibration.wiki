@@ -45,6 +45,7 @@
 - [x] Ensure building against latest .Net 6 SDK (6.0.311)
 - [ ] Bf 109 Preset
 - [ ] Test and Merge contributor pull request for minimise to tray behaviour 
+- [ ] Add in setting to minimise to system tray
 - [ ] Get license in the installer
-- [ ] Requirements analysis from feedback, then triage what to include in 1.3
+- [x] Requirements analysis from feedback
 - [ ] Investigate Potential Bug - Start on Windows Start indicator not working in menu
