@@ -41,7 +41,7 @@
 
 ## 🛠 Version 1.3 Working Notes
 
-- [ ] Get Solution working in VS 17.6.2 on Windows 11
+- [x] Get Solution working in VS 17.6.2 on Windows 11
 - [ ] Update version of .Net from X to Y
 - [ ] Merge contributor pull request for minimise to tray behaviour 
 - [ ] Get license in the installer
