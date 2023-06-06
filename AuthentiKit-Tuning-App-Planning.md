@@ -43,6 +43,7 @@
 
 - [x] Get Solution working in VS 17.6.2 on Windows 11
 - [x] Ensure building against latest .Net 6 SDK (6.0.311)
+- [ ] Bf 109 Preset
 - [ ] Test and Merge contributor pull request for minimise to tray behaviour 
 - [ ] Get license in the installer
 - [ ] Requirements analysis from feedback, then triage what to include in 1.3
