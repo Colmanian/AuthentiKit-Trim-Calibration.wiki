@@ -49,5 +49,6 @@
 - [ ] Get license in the installer
 - [x] Requirements analysis from feedback
 - [ ] Investigate Potential Bug - Start on Windows Start indicator not working in menu
+- [ ] Update Version in App
 - [ ] Update Docs
 - [ ] Update Readme
