@@ -43,12 +43,11 @@
 
 - [x] Get Solution working in VS 17.6.2 on Windows 11
 - [x] Ensure building against latest .Net 6 SDK (6.0.311)
-- [ ] Bf 109 Preset
+- [x] Bf 109 Preset
 - [x] Test and Merge contributor pull request for minimise to tray behaviour 
 - [x] Add in setting to minimise to system tray
-- [ ] Get license in the installer
 - [x] Requirements analysis from feedback
-- [ ] Investigate Potential Bug - Start on Windows Start indicator not working in menu
-- [ ] Update Version in App
+- [x] Update Version in App
+- [ ] Get license in the installer
 - [ ] Update Docs
 - [ ] Update Readme
