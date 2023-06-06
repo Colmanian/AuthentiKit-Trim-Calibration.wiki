@@ -33,7 +33,7 @@
 
 ## 💡 Ideas/Wishlist
 * Axis -> Axis Mappings for calibration and reversal
-* Fully integrate virtual output, removing user dependance on vJoy with custom named vitual devices axes and buttons
+* Fully integrate virtual output, removing user dependence on vJoy with custom named virtual devices axes and buttons
 * Display vJoy output in GUI for easy calibration
 * Traffic light indicators for started/stopped/errored statuses for mappings
 * Group mappings (e.g. Quadrant, Control Column etc.)
@@ -43,4 +43,3 @@
 
 * Get license in the installer
 * Bug - Start on Windows Start indicator not working in menu
-* Add in 
