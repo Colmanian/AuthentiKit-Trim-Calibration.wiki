@@ -10,7 +10,7 @@
 * Would like a way of maping axis to axis and saving calibration settings (authentikit-aka-spit40)
 * Autostart all on running app (bkielczewski)
 * Behaviour - When you clear all, also clear the save file so you don't overwrite the last one
-* Bug - Can't seem to map AuthentiKit Slider Axis (Ian)
+* Bug - Can't seem to map AuthentiKit Slider Axis ([colmanian](https://github.com/colmanian)
 
 ## 🟡 Dev Done - will be in next release
 
@@ -21,9 +21,16 @@
 * Would be nice to have a smoother transition between axis steps (mrmisterno1)
 * Minimize to tray option (Luke)
 * Load minimized on startup option (Luke)
-* Autostart a given profile on running app (Luke)
+* [Issue 33](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/33): Auto-start a given profile on running app (Luke, [Mikey-DB](https://github.com/Mikey-DB))
 * Refresh input devices button in case you start the app before the desired device is plugged in (authentikit-aka-spit40)
-* Reorder Mappings (Ian)
-* Bug - Text curser always moves to end on Mapping Name (Ian)
-* Output a text file with your mappings for printing and easy assignment in sim (Ian)
+* Reorder Mappings ([colmanian](https://github.com/colmanian)
+* Bug - Text curser always moves to end on Mapping Name ([colmanian](https://github.com/colmanian)
+* Output a text file with your mappings for printing and easy assignment in sim ([colmanian](https://github.com/colmanian)
+* BF109 Pre-set ([colmanian](https://github.com/colmanian, Phil S)
+* Initialise joy buttons to be the the current state of any mapped buttons, rather than wait for them to change (Phil S)
+* [Issue 30](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/30): Mapping the same button to multiple mappings causes the app to fail ([colmanian](https://github.com/colmanian))
+* [Issue 31](https://github.com/Colmanian/AuthentiKit-Trim-Calibration/issues/30): Start minimized to tray ([bkielczewski](https://github.com/bkielczewski), [justinwasilenko](https://github.com/justinwasilenko))
+* 
+
+
 
