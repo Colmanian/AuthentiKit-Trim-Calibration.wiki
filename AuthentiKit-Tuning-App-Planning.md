@@ -42,8 +42,8 @@
 ## 🛠 Version 1.3 Working Notes
 
 - [x] Get Solution working in VS 17.6.2 on Windows 11
-- [ ] Update version of .Net from X to Y
-- [ ] Merge contributor pull request for minimise to tray behaviour 
+- [x] Ensure building against latest .Net 6 SDK (6.0.311)
+- [ ] Test and Merge contributor pull request for minimise to tray behaviour 
 - [ ] Get license in the installer
 - [ ] Requirements analysis from feedback, then triage what to include in 1.3
 - [ ] Investigate Potential Bug - Start on Windows Start indicator not working in menu
