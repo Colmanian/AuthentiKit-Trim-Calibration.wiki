@@ -39,7 +39,11 @@
 * Group mappings (e.g. Quadrant, Control Column etc.)
 * Raw encoder button mapping
 
-## 🛠 Version 1.2 Working Notes
+## 🛠 Version 1.3 Working Notes
 
-* Get license in the installer
-* Bug - Start on Windows Start indicator not working in menu
+- [ ] Get Solution working in VS 17.6.2 on Windows 11
+- [ ] Update version of .Net from X to Y
+- [ ] Merge contributor pull request for minimise to tray behaviour 
+- [ ] Get license in the installer
+- [ ] Requirements analysis from feedback, then triage what to include in 1.3
+- [ ] Investigate Potential Bug - Start on Windows Start indicator not working in menu
