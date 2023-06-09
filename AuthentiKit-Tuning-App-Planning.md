@@ -30,6 +30,7 @@
 - [x] Defaults to user directory
 - [x] Help links for mappings
 - [x] FAQs page
+- [x] Bf 109 Preset
 
 ## 💡 Ideas/Wishlist
 * Axis -> Axis Mappings for calibration and reversal
@@ -39,15 +40,6 @@
 * Group mappings (e.g. Quadrant, Control Column etc.)
 * Raw encoder button mapping
 
-## 🛠 Version 1.3 Working Notes
+## 🛠 Version 1.4 Working Notes
 
-- [x] Get Solution working in VS 17.6.2 on Windows 11
-- [x] Ensure building against latest .Net 6 SDK (6.0.311)
-- [x] Bf 109 Preset
-- [x] Test and Merge contributor pull request for minimise to tray behaviour 
-- [x] Add in setting to minimise to system tray
-- [x] Requirements analysis from feedback
-- [x] Update Version in App
-- [ ] Get license in the installer
-- [ ] Update Docs
-- [ ] Update Readme
+- [ ] 
