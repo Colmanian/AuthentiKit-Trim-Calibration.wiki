@@ -40,7 +40,7 @@
 * Group mappings (e.g. Quadrant, Control Column etc.)
 * Raw encoder to button mapping
 
-## 🛠 Version 1.5 Working Notes
+## 🛠 Version 1.6 Working Notes
 
 - [ ] Rotary Mapping
 - [ ] Visual Studio 17.15.5
