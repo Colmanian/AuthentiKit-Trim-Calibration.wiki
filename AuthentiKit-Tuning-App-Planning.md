@@ -42,7 +42,7 @@
 
 ## 🛠 Version 1.6 Working Notes
 
-- [ ] Rotary Mapping
-- [ ] Visual Studio 17.15.5
-- [ ] Check Runtime versions
+- [x] Rotary Mapping
+- [x] Visual Studio 17.15.5
+- [x] Check Runtime versions
 - [ ] Update Docs
